@@ -581,13 +581,14 @@ footer{
     }
 
     .algebra-cards{
-        grid-template-columns: repeat(1, 1fr);
-        align-items: center;
+      display: flex;
+      flex-direction: column;
         justify-content: center;
+        align-items: center;
     }
 
     .algebra-card{
-        width: 300px;
+        width: 90%;
     }
 
     .point-content .point-img img{
