@@ -15,10 +15,14 @@
     <!-- header -->
     <header>
         <nav class="navbar">
+                 <!-- دکمه منو موبایل -->
+                <button class="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
             <div class="logo">
                 <h3>دنیای اتحادها</h3>
             </div>
-            <div>
+             <div>
                 <ul class="nav-links">
                     <li><a href="#" class="active">صفحه اصلی</a></li>
                     <li><a href="#">اتحادها</a></li>
@@ -26,6 +30,20 @@
                     <li><a href="#">درباره ما</a></li>
                 </ul>
             </div>
+             <div class="mobile-menu">
+                    <button class="close-menu">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <ul>
+                    <li><a href="#">صفحه اصلی</a></li>
+                    <li><a href="#">اتحادها</a></li>
+                    <li><a href="#">آزمون</a></li>
+                    <li><a href="#">درباره ما</a></li>
+                    </ul>
+                </div>
+                <!-- لایه تار پشت منوی موبایل -->
+                <div class="overlay"></div>
+
             <div class="nav-slider">
                 <div class="nav-item">
                     <h3>(x+y)²=x²+y²+2xy</h3>
@@ -175,17 +193,17 @@
     </section>
 
     <!-- footer -->
-     <footer>
-            <div class="footer-content">
-                <aside class="footer-about">
-                    <h3>دنیای اتحادها</h3>
-                    <h6>یاد بگیر، کشف کن، حل کن!</h6>
-                </aside>
-                <aside class="copy-rit">
-                    <small>۱۴۰۵ © – دنیای اتحاد‌ها | طراحی و توسعه: عسل صاحبدل</small>
-                </aside>
-            </div>
-     </footer>
+    <footer>
+        <div class="footer-content">
+            <aside class="footer-about">
+                <h3>دنیای اتحادها</h3>
+                <h6>یاد بگیر، کشف کن، حل کن!</h6>
+            </aside>
+            <aside class="copy-rit">
+                <small>۱۴۰۵ © – دنیای اتحاد‌ها | طراحی و توسعه: عسل صاحبدل</small>
+            </aside>
+        </div>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
