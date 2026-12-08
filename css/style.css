@@ -592,8 +592,12 @@ footer{
     }
 
     .algebra-card h3.algebra-formila{
-        font-size: 20px;
+        font-size: 18px;
     }
+
+    .algebra-card h3.algebra-name{
+    font-size: 16px;
+}
 
     .point-content .point-img img{
         width: 150px;
