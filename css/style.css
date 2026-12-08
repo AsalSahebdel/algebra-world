@@ -587,8 +587,12 @@ footer{
         align-items: center;
     }
 
-    .algebra-card{
-        width: 95%;
+  .algebra-card{
+        width: 100%;
+    }
+
+    .algebra-card h3.algebra-formila{
+        font-size: 20px;
     }
 
     .point-content .point-img img{
