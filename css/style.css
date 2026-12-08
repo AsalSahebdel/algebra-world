@@ -143,7 +143,7 @@ header {
 
 .menu-toggle {
     display: none;
-    margin-left: 5px;
+    margin-left: 8px;
     background: transparent;
     border: none;
     font-size: 22px;
@@ -582,10 +582,12 @@ footer{
 
     .algebra-cards{
         grid-template-columns: repeat(1, 1fr);
+        align-items: center;
+        justify-content: center;
     }
 
     .algebra-card{
-        width: 90%;
+        width: 300px;
     }
 
     .point-content .point-img img{
